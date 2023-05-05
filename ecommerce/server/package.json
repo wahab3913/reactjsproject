@@ -4,7 +4,7 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "dev": "nodemon server.js"
+    "dev": "node init && nodemon server.js"
   },
   "dependencies": {
     "dotenv": "^16.0.3",
