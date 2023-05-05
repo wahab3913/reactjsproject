@@ -5,7 +5,7 @@
   "license": "MIT",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon Server.js"
+    "start": "node init && nodemon Server.js"
   },
   "dependencies": {
     "api-query-params": "5.1.1",
